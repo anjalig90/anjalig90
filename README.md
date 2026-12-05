@@ -1,8 +1,6 @@
-# Hi, I'm Anjali Manju Gowda 👋
-
-**Data Analytics · Business Intelligence · Data Engineering · Applied AI**
-
-Dallas–Fort Worth, Texas | M.S. Data Science, University of North Texas | GPA: 4.0/4.0
+<h1 align="center">Hi, I’m Anjali Manju Gowda 👋</h1>
+<p align="center"><strong>Data Analytics · Business Intelligence · Data Engineering · Applied AI</strong></p>
+<p align="center">Dallas–Fort Worth, Texas | M.S. Data Science, University of North Texas | GPA: 4.0/4.0</p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/anjalimanjugowda/)
 
@@ -21,30 +19,27 @@ Data Analytics and Business Intelligence professional with 3+ years of experienc
 
 ## Featured projects
 
-### 01 · Enterprise E-Commerce Business Intelligence
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-End-to-end retail analytics using the public Olist dataset, covering customer behavior, delivery performance, seller analytics, reporting and data quality.
+<h3>01 · Enterprise E-Commerce Business Intelligence</h3><br><br>End-to-end retail analytics using the public Olist dataset, covering customer behavior, delivery performance, seller analytics, reporting and data quality.
+<br>• 99,441 historical orders analyzed; 155 SQL analytical queries.<br>• Python ETL, SQLite analytical warehouse and interactive Streamlit reporting.<br>• Historical findings and proposed experiments are distinguished from one another.<br><br><a href="https://github.com/anjalig90/olist-ecommerce-business-intelligence">Repository</a> · <a href="https://olist-ecommerce-business-intelligence-auddbipr6q4wuerp8kwrzz.streamlit.app/">Live dashboard</a>
 
-- 99,441 historical orders analyzed; 155 SQL analytical queries.
-- Python ETL, SQLite analytical warehouse and interactive Streamlit reporting.
-- Historical findings and proposed experiments are distinguished from one another.
+</td>
+<td width="50%" valign="top">
 
-[Repository](https://github.com/anjalig90/olist-ecommerce-business-intelligence) · [Live dashboard](https://olist-ecommerce-business-intelligence-auddbipr6q4wuerp8kwrzz.streamlit.app/)
+<h3>02 · Enterprise Mobility & Business Decision Intelligence</h3><br><br>Transportation analytics using official NYC TLC trip records, covering financial performance, demand forecasting, pricing scenarios and data governance.
+<br>• 60,303,866 Q1 2024 trip records aggregated; 150 SQL queries validated on a separate one-million-record subset.<br>• PostgreSQL, Spark, Delta Lake, Python, Tableau and Streamlit.<br>• Random forest forecast achieved approximately 32% lower MAE than the weekly baseline on a 19-day holdout; not a guarantee of future performance.<br>• Five Tableau dashboards and ten Streamlit application pages.<br><br><a href="https://github.com/anjalig90/enterprise-mobility-decision-intelligence">Repository</a> · <a href="https://enterprise-mobility-decision-intelligence.streamlit.app/">Live dashboard</a> · <a href="https://public.tableau.com/app/profile/anjali.manju.gowda/vizzes">Tableau Public</a>
 
-### 02 · Enterprise Mobility & Business Decision Intelligence
+</td>
+</tr>
+<tr><td colspan="2">
 
-Transportation analytics using official NYC TLC trip records, covering financial performance, demand forecasting, pricing scenarios and data governance.
+<h3>03 · AI-Powered Data Analytics & BI Copilot — planned</h3><br><br>A learning project combining SQL analytics, data profiling, natural-language questions and document-grounded answers using local LLMs, LangChain and Hugging Face embeddings.
 
-- 60,303,866 Q1 2024 trip records aggregated; 150 SQL queries validated on a separate one-million-record subset.
-- PostgreSQL, Spark, Delta Lake, Python, Tableau and Streamlit.
-- Random forest forecast achieved approximately 32% lower MAE than the weekly baseline on a 19-day holdout; not a guarantee of future performance.
-- Five Tableau dashboards and ten Streamlit application pages.
-
-[Repository](https://github.com/anjalig90/enterprise-mobility-decision-intelligence) · [Live dashboard](https://enterprise-mobility-decision-intelligence.streamlit.app/) · [Tableau Public](https://public.tableau.com/app/profile/anjali.manju.gowda/vizzes)
-
-### 03 · AI-Powered Data Analytics & BI Copilot — planned
-
-A learning project combining SQL analytics, data profiling, natural-language questions and document-grounded answers using local LLMs, LangChain and Hugging Face embeddings.
+</td></tr>
+</table>
 
 ## Tech stack
 
@@ -70,11 +65,13 @@ A learning project combining SQL analytics, data profiling, natural-language que
 
 ## GitHub activity
 
-![GitHub stats](https://github-readme-stats.shion.dev/api?username=anjalig90&theme=radical&hide_border=true)
-
-![Contribution streak](https://streak-stats.demolab.com/?user=anjalig90&theme=radical&hide_border=true)
-
-![Repository languages](https://github-readme-stats.shion.dev/api/top-langs/?username=anjalig90&theme=radical&hide_border=true&layout=compact)
+<p align="center">
+<img width="48%" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=anjalig90&theme=radical&hide_border=true" />
+<img width="48%" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=anjalig90&theme=radical&hide_border=true" />
+</p>
+<p align="center">
+<img width="70%" alt="Repository languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=anjalig90&theme=radical&hide_border=true&layout=compact" />
+</p>
 
 <details>
 <summary>More GitHub activity</summary>
