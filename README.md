@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I’m Anjali Manju Gowda 👋</h1>
 <p align="center"><strong>Data Analytics · Business Intelligence · Data Engineering · Applied AI</strong></p>
-<p align="center">Dallas–Fort Worth, Texas | M.S. Data Science, University of North Texas | GPA: 4.0/4.0</p>
+<p align="center">Dallas–Fort Worth, Texas | M.S. Data Science, University of North Texas | GPA: 3.92/4.0</p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/anjalimanjugowda/)
 
