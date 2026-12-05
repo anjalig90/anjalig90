@@ -1,24 +1,92 @@
-# 💫 About Me:
-## 💫 About Me<br><br>I'm a Data Analytics and Business Intelligence professional with 3+ years of experience, passionate about transforming complex data into actionable insights, intelligent applications, and impactful business solutions.<br><br>🎓 **Education:** M.S. in Data Science, University of North Texas | GPA: 4.0/4.0.<br><br>🔭 **I'm currently working on:** End-to-end Data Analytics, Business Intelligence, Data Engineering, and AI-powered analytics projects.<br><br>👯 **I'm looking to collaborate on:** Open-source projects in Data Analytics, Business Intelligence, Data Engineering, Machine Learning, and Generative AI.<br><br>🤝 **I'm looking for help with:** Building scalable AI-powered data applications, LLM integration, RAG pipelines, and cloud-based data solutions.<br><br>🌱 **I'm currently learning:** Generative AI, LLMs, RAG, LangChain, Hugging Face, AI Agents, Databricks, Cloud Computing, and MLOps.<br><br>💬 **Ask me about:** SQL, Python, Power BI, Tableau, Advanced Excel, ETL, Data Warehousing, Data Quality, Statistical Analysis, KPI Development, and Business Analytics.<br><br>🛠️ **I enjoy building:** Interactive dashboards, automated reporting solutions, enterprise data pipelines, predictive models, and intelligent analytics applications.<br><br>📊 **My areas of interest:** Financial Analytics, Customer Intelligence, Marketing Analytics, Operational Analytics, Product Analytics, Supply Chain Analytics, and AI-driven Decision Support.<br><br>💡 **My approach:** Understand the business problem, ensure data integrity, uncover meaningful patterns, and translate insights into actionable recommendations.<br><br>🎯 **My goal:** To bridge the gap between Data Analytics, Business Intelligence, and Artificial Intelligence by developing practical, scalable, and business-focused solutions.<br><br>📚 **I believe in:** Continuous learning, innovation, collaboration, analytical thinking, data integrity, and responsible AI.<br><br>💼 **Open to opportunities:** Full-time roles in Data Analytics, Business Intelligence, Business Analytics, Data Engineering, AI-powered Analytics, and related Data & AI fields.<br><br>📍 **Location:** Dallas–Fort Worth, Texas, USA | Open to remote, hybrid, and on-site opportunities.<br><br>🌐 **Let's connect:** I'm always happy to connect with recruiters, hiring managers, industry professionals, and fellow data and AI enthusiasts to explore opportunities, exchange ideas, and collaborate on meaningful projects.<br><br>⚡ **Fun fact:** I enjoy turning messy datasets into meaningful stories. For me, every dataset is a puzzle waiting to be solved, and every insight is an opportunity to make a difference!<br><br>---<br><br>✨ *Turning data into insights, insights into decisions, and ideas into intelligent solutions.*
+# Hi, I'm Anjali Manju Gowda 👋
 
+**Data Analytics · Business Intelligence · Data Engineering · Applied AI**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/anjali_mg) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/anjalimanjugowda) 
+Dallas–Fort Worth, Texas | M.S. Data Science, University of North Texas | GPA: 4.0/4.0
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=plastic&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=plastic&logo=apple&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=plastic&logo=oracle&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=plastic&logo=streamlit&logoColor=white) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=plastic&logo=snowflake&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=plastic&logo=anaconda&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=plastic&logo=Apache%20Airflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=plastic&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=plastic&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=plastic&logo=plotly&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=anjalig90&theme=shadow_blue&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=anjalig90&theme=shadow_blue&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=anjalig90&theme=shadow_blue&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/anjalimanjugowda/)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=anjalig90&theme=radical&no-frame=true&no-bg=false&margin-w=4)
+## About me
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+Data Analytics and Business Intelligence professional with 3+ years of experience in SQL development, enterprise reporting, data integration and business analytics. I enjoy connecting reliable data pipelines with clear visualizations and actionable business insights.
+
+- 🔭 **Currently working on:** End-to-end analytics and AI-powered data applications.
+- 👯 **Looking to collaborate on:** Open-source analytics, BI, data engineering and applied AI projects.
+- 🤝 **Looking for help with:** Local LLM deployment, RAG pipelines and scalable AI applications.
+- 🌱 **Currently learning:** Generative AI, LLMs, RAG, LangChain, Hugging Face and MLOps.
+- 💬 **Ask me about:** SQL, Python, Power BI, Tableau, Excel, ETL, data quality and KPI reporting.
+- 🎯 **Interests:** Financial, customer, operational and AI-powered analytics.
+- ⚡ **Fun fact:** I enjoy turning messy datasets into meaningful business stories.
+- 💼 **Open to opportunities:** Full-time Data Analyst, BI Analyst, Business Data Analyst, Reporting Analyst and related Data & AI roles. Open to remote, hybrid and on-site opportunities.
+
+## Featured projects
+
+### 01 · Enterprise E-Commerce Business Intelligence
+
+End-to-end retail analytics using the public Olist dataset, covering customer behavior, delivery performance, seller analytics, reporting and data quality.
+
+- 99,441 historical orders analyzed; 155 SQL analytical queries.
+- Python ETL, SQLite analytical warehouse and interactive Streamlit reporting.
+- Historical findings and proposed experiments are distinguished from one another.
+
+[Repository](https://github.com/anjalig90/olist-ecommerce-business-intelligence) · [Live dashboard](https://olist-ecommerce-business-intelligence-auddbipr6q4wuerp8kwrzz.streamlit.app/)
+
+### 02 · Enterprise Mobility & Business Decision Intelligence
+
+Transportation analytics using official NYC TLC trip records, covering financial performance, demand forecasting, pricing scenarios and data governance.
+
+- 60,303,866 Q1 2024 trip records aggregated; 150 SQL queries validated on a separate one-million-record subset.
+- PostgreSQL, Spark, Delta Lake, Python, Tableau and Streamlit.
+- Random forest forecast achieved approximately 32% lower MAE than the weekly baseline on a 19-day holdout; not a guarantee of future performance.
+- Five Tableau dashboards and ten Streamlit application pages.
+
+[Repository](https://github.com/anjalig90/enterprise-mobility-decision-intelligence) · [Live dashboard](https://enterprise-mobility-decision-intelligence.streamlit.app/) · [Tableau Public](https://public.tableau.com/app/profile/anjali.manju.gowda/vizzes)
+
+### 03 · AI-Powered Data Analytics & BI Copilot — planned
+
+A learning project combining SQL analytics, data profiling, natural-language questions and document-grounded answers using local LLMs, LangChain and Hugging Face embeddings.
+
+## Tech stack
+
+### Languages & analytics
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square) ![T-SQL](https://img.shields.io/badge/T--SQL-334155?style=flat-square) ![PL/pgSQL](https://img.shields.io/badge/PL%2FpgSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+### Business intelligence
+
+![Power BI](https://img.shields.io/badge/Power%20BI-C99800?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-1769AA?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![DAX](https://img.shields.io/badge/DAX-334155?style=flat-square) ![SSRS](https://img.shields.io/badge/SSRS-334155?style=flat-square) ![SSAS](https://img.shields.io/badge/SSAS-334155?style=flat-square)
+
+### Databases & data engineering
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square) ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-334155?style=flat-square) ![SSIS](https://img.shields.io/badge/SSIS-334155?style=flat-square) ![Informatica](https://img.shields.io/badge/Informatica-FF4D00?style=flat-square)
+
+### Cloud & development
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+### Currently learning — Generative AI
+
+![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-B8860B?style=flat-square&logo=huggingface&logoColor=white) ![AI Agents](https://img.shields.io/badge/AI%20Agents-6D28D9?style=flat-square) ![MLOps](https://img.shields.io/badge/MLOps-6D28D9?style=flat-square)
+
+## GitHub activity
+
+![GitHub stats](https://github-readme-stats.shion.dev/api?username=anjalig90&theme=radical&hide_border=true)
+
+![Contribution streak](https://streak-stats.demolab.com/?user=anjalig90&theme=radical&hide_border=true)
+
+![Repository languages](https://github-readme-stats.shion.dev/api/top-langs/?username=anjalig90&theme=radical&hide_border=true&layout=compact)
+
+<details>
+<summary>More GitHub activity</summary>
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=anjalig90&theme=radical&no-frame=true)
+
+![Developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+</details>
+
+![Profile views](https://komarev.com/ghpvc/?username=anjalig90&color=00bcd4)
 
 ---
-[![](https://komarev.com/ghpvc/?username=anjalig90&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+*Turning data into insights, insights into decisions, and ideas into intelligent solutions.*
