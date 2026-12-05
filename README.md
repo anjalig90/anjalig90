@@ -34,11 +34,6 @@ Data Analytics and Business Intelligence professional with 3+ years of experienc
 
 </td>
 </tr>
-<tr><td colspan="2">
-
-<h3>03 · AI-Powered Data Analytics & BI Copilot — planned</h3><br><br>A learning project combining SQL analytics, data profiling, natural-language questions and document-grounded answers using local LLMs, LangChain and Hugging Face embeddings.
-
-</td></tr>
 </table>
 
 ## Tech stack
