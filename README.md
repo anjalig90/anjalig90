@@ -82,3 +82,9 @@ Data Analytics and Business Intelligence professional with 3+ years of experienc
 ---
 
 *Turning data into insights, insights into decisions, and ideas into intelligent solutions.*
+
+### Applied AI & Enterprise Decision Intelligence
+
+[Repository](https://github.com/anjalig90/ai-workbench-data-intelligence) · [Interactive showcase](https://ai-workbench-data-intelligence.streamlit.app/)
+
+Synthetic enterprise analytics, approved natural-language SQL, semantic retrieval evaluation, local PDF RAG, anomaly screening and FastAPI. Public showcase does not run a hosted generative chatbot.
